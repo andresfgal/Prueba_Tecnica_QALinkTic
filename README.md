@@ -33,7 +33,7 @@ mvn clean verify
 
 El reporte generado por Serenity BDD (con el detalle de cada paso, capturas de pantalla y resultados) está publicado y disponible para consulta en:
 
-Para VEr el reporte se debe ir a la siguiente URL(https://andresfgal.github.io/Prueba_Tecnica_QALinkTic/)**
+Para VEr el reporte se debe ir a la siguiente URL **(https://andresfgal.github.io/Prueba_Tecnica_QALinkTic/)**
 
 En el reporte se puede ver:
 - Resumen general de la ejecución (escenario pasado/fallido)
