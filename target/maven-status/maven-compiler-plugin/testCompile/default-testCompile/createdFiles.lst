@@ -1,0 +1,4 @@
+com\qalinktic\pages\LoginPage.class
+com\qalinktic\pages\PimPage.class
+com\qalinktic\pages\DirectoryPage.class
+com\qalinktic\tests\OrangeHRMTest.class
