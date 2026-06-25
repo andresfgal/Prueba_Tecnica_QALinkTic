@@ -2,7 +2,7 @@
 
 Automatización del flujo de gestión de empleados en **OrangeHRM** utilizando **Selenium WebDriver** + **Serenity BDD** con el patrón Page Object Model (POM), sobre Java y JUnit.
 
-## 🎯 Flujo automatizado
+##Flujo automatizado
 
 El escenario de agregar un empleado, validar en directorio que haya quedado registrado ejecuta los siguientes pasos:
 
